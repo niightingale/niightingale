@@ -1,3 +1,3 @@
 - 👋 Hi, I’m @niightingale (Achere Eyong)
 - 👀 I’m interested in application and game development.
-- 🌱 I hav experience with Python, C# and Angular.
+- 🌱 I have experience with Python, C# and Angular.
